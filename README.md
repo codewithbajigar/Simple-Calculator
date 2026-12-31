@@ -30,17 +30,6 @@ Simple-Calculator/
 └── README.md
 ```
 
-## ⚙️ How to Run
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder.
-3. Open `index.html` in your web browser.
-4. Start performing calculations!
 
 ## 🎯 Project Objective
 
