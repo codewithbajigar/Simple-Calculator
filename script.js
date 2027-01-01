@@ -7,9 +7,14 @@ for (let i = 0; i < buttonsEl.length; i++) {
     const buttonValue = buttonsEl[i].textContent;
     if (buttonValue === "Clear") {
       clearResult();
-    } else if (buttonValue === "=") {
+    }
+    else if (buttonValue === "Back") {
+      backResult();
+    } 
+    else if (buttonValue === "=") {
       calculateResult();
-    } else {
+    } 
+    else {
       appendValue(buttonValue);
     }
   });
@@ -19,9 +24,23 @@ function clearResult() {
   inputFieldEl.value = "";
 }
 
+
+let previousExpression = "";
+
 function calculateResult() {
+  previousExpression = inputFieldEl.value;
   inputFieldEl.value = eval(inputFieldEl.value);
 }
+
+function backResult() {
+  if (previousExpression !== "") {
+    inputFieldEl.value = previousExpression;
+    previousExpression = "";
+  } else {
+    inputFieldEl.value = inputFieldEl.value.slice(0, -1);
+  }
+}
+
 
 function appendValue(buttonValue) {
   inputFieldEl.value += buttonValue;

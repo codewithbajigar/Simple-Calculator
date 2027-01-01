@@ -51,8 +51,8 @@ button:hover{
 }
 
 .clear{
-    background-color: #ff4136;
-    color: #0b1333;
+    background-color: #f61f14;
+    color: #151f49;
 }
 
 .number, .decimal{
@@ -68,6 +68,6 @@ button:hover{
 
 .equals{
     background-color: #1cf304d2;
-    grid-row: span 3;
+    grid-row: span 2;
     color: #fff;
 }
